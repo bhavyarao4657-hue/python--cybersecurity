@@ -1,0 +1,5 @@
+ERROR: Server connection failed
+WARNING: High CPU usage
+ERROR: Database connection failed
+FAILED LOGIN: User attempt
+WARNING: Low memory

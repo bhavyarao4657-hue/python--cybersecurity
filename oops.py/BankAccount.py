@@ -1,0 +1,23 @@
+class Account:
+    def __init__(self,owner,bal=)
+          self.owner = owner
+          self.___bal = bal
+    def deposit(self,amt):
+         self.___bal += amt
+    def withdraw(self,amt):
+         if amt> self.__bal:
+                print("Insufficient funds")
+         else:
+              self.__bal -= amt
+              @property
+              def balance(self):
+                   return self.___bal
+              class Savings(Account):
+                   def add_interest(self):
+                        self.deposit(self.balance *0.1)
+                s = Savings("Ravi", 1000)
+                s.deposit(500)
+              s.withdraw(2000)
+              s.add_interest()
+              print(s.owner,s.balance)
+              

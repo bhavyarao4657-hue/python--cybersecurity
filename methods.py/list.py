@@ -1,0 +1,11 @@
+a = [10, 20, 30, 20]
+a.append(40)
+a.insert(1, 15)	
+a.extend([40, 50])	
+a.remove(20)		
+a.pop()	
+a.clear()	
+a.count(20)	
+a.sort()	
+a.reverse()
+b = a.copy()

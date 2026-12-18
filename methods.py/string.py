@@ -1,0 +1,15 @@
+s = "hello python programming"
+
+print("Original:", s)
+print("Uppercase:", s.upper())
+print("Lowercase:", s.lower())
+print("Title:", s.title())
+print("Capitalize:", s.capitalize())
+print("Count:", s.count("o"))
+print("Find:", s.find("python"))
+print("Replace:", s.replace("python", "java"))
+print("Split:", s.split())
+print("Starts with:", s.startswith("hello"))
+print("Ends with:", s.endswith("ing"))
+print("Length:", len(s))
+print("Slicing:", s[0:5])

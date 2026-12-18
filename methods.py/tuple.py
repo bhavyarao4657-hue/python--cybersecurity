@@ -1,0 +1,15 @@
+
+t = (10, 20, 10, 30, 40)
+
+print("Original tuple:", t)
+print("Count:", t.count(10))
+print("Index:", t.index(30))
+print("Length:", len(t))
+print("Maximum:", max(t))
+print("Minimum:", min(t))
+print("Sum:", sum(t))
+print("Sorted:", sorted(t))
+print("First element:", t[0])
+print("Last element:", t[-1])
+print("Slicing:", t[1:4])
+print("Membership:", 20 in t)
